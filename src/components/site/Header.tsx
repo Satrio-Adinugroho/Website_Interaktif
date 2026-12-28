@@ -4,9 +4,10 @@ import { BracketLink } from "./ui";
 
 const links = [
   { href: "#tentang", label: "Tentang" },
-  { href: "#layanan", label: "Layanan" },
-  { href: "#proses", label: "Proses" },
-  { href: "#program", label: "Program" },
+  { href: "#pmos", label: "PMOS" },
+  { href: "#ekosistem", label: "Ekosistem" },
+  { href: "#cara-kerja", label: "Cara kerja" },
+  { href: "#perangkat", label: "Perangkat" },
   { href: "#kontak", label: "Kontak" },
 ];
 
@@ -33,7 +34,7 @@ export function Header() {
           SERA
         </a>
         <p className="hidden text-sm font-normal text-foreground md:block">
-          Edukasi • Pendampingan • Teknologi
+          Biosensor • Smartwatch • Aplikasi
         </p>
         <div className="flex items-center justify-end gap-6 md:gap-10">
           <BracketLink href="#kontak" className="hidden sm:inline-flex">

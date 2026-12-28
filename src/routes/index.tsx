@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Cursor } from "@/components/site/Cursor";
 import { Header } from "@/components/site/Header";
-import { About, Contact, Hero, Process, Programs, ScrollBand, Services } from "@/components/site/Sections";
+import { About, Contact, Device, Ecosystem, Hero, Pmos, Process, ScrollBand } from "@/components/site/Sections";
 
 // The home route ships no og:image, so serve-time hosting can inject the
 // project's social preview (explicit og:image or latest screenshot).
@@ -12,13 +12,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "SERA menghubungkan edukasi, pendampingan, dan teknologi untuk kesadaran kesehatan reproduksi.",
+          "SERA adalah ekosistem pemantauan kesehatan reproduksi perempuan berbasis wearable biosensor dan machine learning untuk mendukung kesadaran terhadap PMOS.",
       },
       { property: "og:title", content: "SERA — Smart Ecosystem for Reproductive Awareness" },
       {
         property: "og:description",
         content:
-          "Ekosistem cerdas untuk edukasi, pendampingan, dan teknologi kesehatan reproduksi.",
+          "SERA adalah ekosistem pemantauan kesehatan reproduksi perempuan berbasis wearable biosensor dan machine learning untuk mendukung kesadaran terhadap PMOS.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -35,10 +35,11 @@ function Index() {
       <main>
         <Hero />
         <About />
+        <Pmos />
         <ScrollBand text="Smart Ecosystem for Reproductive Awareness" />
-        <Services />
+        <Ecosystem />
         <Process />
-        <Programs />
+        <Device />
       </main>
       <Contact />
     </>
